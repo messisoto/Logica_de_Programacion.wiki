@@ -1,3 +1,5 @@
+<meta charset="UFT8">
+
 <h1>mi primer programa HTML!!</h1>
 <br>
 <br>
@@ -8,3 +10,4 @@ ingresa <a href="https://es.wikipedia.org/wiki/JavaScript">aquí</a> para ver un
 <script>
 	alert("Esto si es lenguaje de programación");
 </script>
+
